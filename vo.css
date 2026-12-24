@@ -1,0 +1,9 @@
+html, body { margin: 0; height: 100%; background: #fff; overflow: hidden; }
+/* chừa vạch vuốt dưới đáy iPhone để không che thanh menu */
+#app { position: fixed; top: 0; left: 0; width: 100%; height: calc(100% - env(safe-area-inset-bottom, 0px)); border: 0; display: block; background: #fcebef; }
+#load { position: fixed; inset: 0; z-index: 2; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px;
+  background: #fcebef; color: #6f7290; font: 15px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; text-align: center; padding: 0 24px; }
+#load img { width: 220px; height: auto; border-radius: 18px; background: #fff; box-shadow: 0 8px 26px rgba(155,44,69,.15); animation: pulse 1.4s ease-in-out infinite; }
+#load a { color: #1f4f9e; }
+.hide { display: none !important; }
+@keyframes pulse { 50% { opacity: .6; } }
